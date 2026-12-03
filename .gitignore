@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.sqlite3*
+docs/*
+!docs/events.md
+!docs/leave.md
